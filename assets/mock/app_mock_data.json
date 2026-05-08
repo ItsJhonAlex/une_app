@@ -1,0 +1,117 @@
+{
+  "auth": {
+    "userId": "usuario_prueba",
+    "password": "UneApp2026!"
+  },
+  "dashboard": {
+    "appTitle": "UNE LECTORES",
+    "greeting": "Hola, Lector",
+    "assignedRouteLabel": "Ruta asignada:",
+    "assignedRoute": "Norte 04",
+    "pendingClients": 14,
+    "pendingSubtitle": "Lecturas faltantes",
+    "recentTitle": "Consultas recientes",
+    "recentItems": [
+      {
+        "folio": "100293",
+        "timeAgo": "Hace 10 min",
+        "status": "Pagado",
+        "statusTone": "success"
+      },
+      {
+        "folio": "100290",
+        "timeAgo": "Hace 45 min",
+        "status": "Mora",
+        "statusTone": "danger"
+      },
+      {
+        "folio": "100299",
+        "timeAgo": "Hace 2 horas",
+        "status": "Pendiente",
+        "statusTone": "warning"
+      },
+      {
+        "folio": "100292",
+        "timeAgo": "Hace 3 horas",
+        "status": "Pagado",
+        "statusTone": "success"
+      },
+      {
+        "folio": "100291",
+        "timeAgo": "Hace 4 horas",
+        "status": "Pendiente",
+        "statusTone": "warning"
+      }
+    ],
+    "actions": [
+      {
+        "title": "Buscar por folio",
+        "icon": "hash",
+        "color": "blue"
+      },
+      {
+        "title": "Buscar por ruta",
+        "icon": "route",
+        "color": "amber"
+      }
+    ],
+    "bottomNav": ["Inicio", "Consultas", "Historial"],
+    "folioClients": [
+      {
+        "folio": "100293",
+        "name": "Roberto Gómez Bolaños",
+        "address": "Calle Independencia 405, Int 2. Colonia Centro, C.P. 44100",
+        "route": "Norte 04",
+        "status": "Pendiente",
+        "statusTone": "warning",
+        "consumptionKwh": 482,
+        "rechargeAmount": 145.5,
+        "totalToPay": 1280.0
+      },
+      {
+        "folio": "100290",
+        "name": "María Elena Ruiz",
+        "address": "Avenida Juárez 128, Colonia Americana, C.P. 44160",
+        "route": "Norte 04",
+        "status": "Pagado",
+        "statusTone": "success",
+        "consumptionKwh": 318,
+        "rechargeAmount": 0,
+        "totalToPay": 860.0
+      },
+      {
+        "folio": "100299",
+        "name": "Carlos Alberto Pérez",
+        "address": "Calle Morelos 74, Colonia Centro, C.P. 44100",
+        "route": "Sur 02",
+        "status": "Mora",
+        "statusTone": "danger",
+        "consumptionKwh": 521,
+        "rechargeAmount": 198.0,
+        "totalToPay": 1495.0
+      },
+      {
+        "folio": "100292",
+        "name": "Laura Méndez Torres",
+        "address": "Privada del Sol 18, Colonia Ladrón de Guevara, C.P. 44600",
+        "route": "Centro 01",
+        "status": "Pagado",
+        "statusTone": "success",
+        "consumptionKwh": 267,
+        "rechargeAmount": 0,
+        "totalToPay": 720.0
+      },
+      {
+        "folio": "100291",
+        "name": "Jorge Luis Navarro",
+        "address": "Calle Reforma 211, Colonia Chapalita, C.P. 45040",
+        "route": "Norte 04",
+        "status": "Pendiente",
+        "statusTone": "warning",
+        "consumptionKwh": 401,
+        "rechargeAmount": 95.0,
+        "totalToPay": 1040.0
+      }
+    ]
+  }
+}
